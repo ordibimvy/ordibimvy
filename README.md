@@ -8,14 +8,14 @@
 - **WEX** · Software Engineer Intern, Enterprise Applications (Summer 2027) · selected for a cohort of 20 from 8,000 applicants
 
 ### Experience
-**Co-Founder & Software Engineer · Orductive** · Nov 2025 to present
+**Co-Founder & Software Engineer · Orductive** · Nov 2025 to present  
 AI-first web studio building sites for small businesses and nonprofits.
 - Shipped 5+ client projects; moved our builds from AI site builders to our own React + TypeScript stack
 - Wired Stripe one-time and monthly donations for 3 sites
 - Connected Supabase + Resend so site forms store submissions and send email
 - Migrated a nonprofit's domain to Netlify with a documented rollback plan
 
-**Data Engineer Intern · OncoSys AI** · May to Aug 2026
+**Data Engineer Intern · OncoSys AI** · May to Aug 2026  
 - Built data quality and provenance checks for an oncology real-world data pipeline, using a 300-patient synthetic breast cancer cohort
 
 ### Featured projects
@@ -26,8 +26,8 @@ AI-first web studio building sites for small businesses and nonprofits.
 | SQL Data Warehouse | Dockerized warehouse that extracts, cleans, transforms and loads CSV data into structured tables. |
 
 ### Tech
-**Languages & data:** Python, SQL, Pandas, ETL, data cleaning
-**Web:** React, TypeScript, Supabase, Stripe, Resend, Netlify
+**Languages & data:** Python, SQL, Pandas, ETL, data cleaning  
+**Web:** React, TypeScript, Supabase, Stripe, Resend, Netlify  
 **Tools:** Docker, Git
 
 **Certifications:** IBM Databases and SQL for Data Science with Python · IBM Python Project for Data Engineering
